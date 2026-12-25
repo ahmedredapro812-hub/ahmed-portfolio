@@ -243,6 +243,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
 .cert-list i{font-style:normal;font-size:12px;color:var(--warm);margin-inline-start:9px;font-family:"NSLat",sans-serif;direction:ltr;display:inline-block}
 .cert-list em{display:block;font-style:normal;font-family:"NSLat",sans-serif;direction:ltr;text-align:left;font-size:11.5px;color:var(--soft);margin-top:4px}
 
+.cert-list li.cert{display:flex;gap:16px;align-items:flex-start}
+.cert-list li.cert .ctxt{flex:1 1 auto;min-width:0}
+.cert-list li.cert .shot{flex:0 0 auto;display:block;border:1px solid var(--line);background:#fff;padding:3px;box-shadow:0 2px 10px rgba(30,42,36,.09);line-height:0;transition:box-shadow .15s}
+.cert-list li.cert .shot:hover{box-shadow:0 4px 16px rgba(30,42,36,.16)}
+.cert-list li.cert .shot img{width:160px;height:auto;display:block}
+@media(max-width:520px){.cert-list li.cert{display:block}.cert-list li.cert .shot{width:200px;margin-bottom:10px}.cert-list li.cert .shot img{width:200px}}
+
 </style>
 <style>
 .cert-group{margin-top:26px;padding-bottom:8px;border-bottom:1px solid var(--line);font-size:13px;font-weight:600;color:var(--warm);letter-spacing:.02em}
@@ -583,17 +590,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
     </ul>
     <div class="cert-group">OSHA 30 ساعة <span class="lat">OCCUPATIONAL SAFETY</span></div>
     <ul class="cert-list">
-      <li><b>OSHA 30 ساعة — الصناعة العامة</b><span>Gulf Academy for Safety / IASP · يونيو ٢٠٢٠</span><em>OSHA 30-Hour General Industry</em></li>
-      <li><b>OSHA 30 ساعة — صناعة التشييد</b><span>Gulf Academy for Safety · يوليو ٢٠٢٠</span><em>OSHA 30-Hour Construction</em></li>
-      <li><b>OSHA 30 ساعة — شهادة الاعتماد</b><span>International Association of Safety Professionals · ٢٠٢٠</span><em>30-Hour Construction — IASP</em></li>
+      <li class="cert"><a class="shot" href="certs/f-ae4ff107.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — OSHA 30 ساعة — الصناعة العامة"><img src="certs/t-ae4ff107.jpg" alt="OSHA 30 ساعة — الصناعة العامة" loading="lazy" decoding="async" width="200" height="248"></a><div class="ctxt"><b>OSHA 30 ساعة — الصناعة العامة</b><span>Gulf Academy for Safety / IASP · يونيو ٢٠٢٠</span><em>OSHA 30-Hour General Industry</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-39a03c38.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — OSHA 30 ساعة — صناعة التشييد"><img src="certs/t-39a03c38.jpg" alt="OSHA 30 ساعة — صناعة التشييد" loading="lazy" decoding="async" width="200" height="253"></a><div class="ctxt"><b>OSHA 30 ساعة — صناعة التشييد</b><span>Gulf Academy for Safety · يوليو ٢٠٢٠</span><em>OSHA 30-Hour Construction</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-76c0e177.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — OSHA 30 ساعة — شهادة الاعتماد"><img src="certs/t-76c0e177.jpg" alt="OSHA 30 ساعة — شهادة الاعتماد" loading="lazy" decoding="async" width="200" height="158"></a><div class="ctxt"><b>OSHA 30 ساعة — شهادة الاعتماد</b><span>International Association of Safety Professionals · ٢٠٢٠</span><em>30-Hour Construction — IASP</em></div></li>
     </ul>
     <div class="cert-group">الري واللاندسكيب <span class="lat">IRRIGATION</span></div>
     <ul class="cert-list">
-      <li><b>تصميم وتنفيذ شبكات الري الحديثة — ٤٠ ساعة</b><span>ATC — Advanced Training Center · أكتوبر – ديسمبر ٢٠٢٣</span><em>Modern Irrigation Systems — AutoCAD & RainCAD</em></li>
+      <li class="cert"><a class="shot" href="certs/f-f0ddd3ca.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — تصميم وتنفيذ شبكات الري الحديثة — ٤٠ ساعة"><img src="certs/t-f0ddd3ca.jpg" alt="تصميم وتنفيذ شبكات الري الحديثة — ٤٠ ساعة" loading="lazy" decoding="async" width="200" height="136"></a><div class="ctxt"><b>تصميم وتنفيذ شبكات الري الحديثة — ٤٠ ساعة</b><span>ATC — Advanced Training Center · أكتوبر – ديسمبر ٢٠٢٣</span><em>Modern Irrigation Systems — AutoCAD & RainCAD</em></div></li>
     </ul>
     <div class="cert-group">السلامة والصحة المهنية <span class="lat">SAFETY & HEALTH</span></div>
     <ul class="cert-list">
-      <li><b>السلامة والصحة المهنية — تدريب أساسي</b><span>الاتحاد العام لنقابات عمال مصر · ديسمبر ٢٠١٩ · تقدير امتياز</span><em>Occupational Safety & Health</em></li>
+      <li class="cert"><a class="shot" href="certs/f-77c9261b.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — السلامة والصحة المهنية — تدريب أساسي"><img src="certs/t-77c9261b.jpg" alt="السلامة والصحة المهنية — تدريب أساسي" loading="lazy" decoding="async" width="200" height="243"></a><div class="ctxt"><b>السلامة والصحة المهنية — تدريب أساسي</b><span>الاتحاد العام لنقابات عمال مصر · ديسمبر ٢٠١٩ · تقدير امتياز</span><em>Occupational Safety & Health</em></div></li>
     </ul>
     <div class="cert-group">إدارة المشروعات <span class="lat">PROJECT MANAGEMENT</span></div>
     <ul class="cert-list">
@@ -602,40 +609,40 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
     </ul>
     <div class="cert-group">شهادات السلامة القصيرة ٢٠٢٠ <span class="lat">SHORT SAFETY CERTIFICATES</span></div>
     <ul class="cert-list">
-      <li><b>الوعي بالسلامة الكهربائية</b><span>Knights of Safety / International Association for Chemical Safety · ١٥ أبريل ٢٠٢٠</span><em>Electrical Safety Awareness</em></li>
-      <li><b>السلامة من الحرائق في مكان العمل</b><span>Knights of Safety · ٣٠ أبريل ٢٠٢٠</span><em>Workplace Fire Safety Induction</em></li>
-      <li><b>الوعي بصحائف بيانات السلامة</b><span>Knights of Safety / Sevron · ٨ سبتمبر ٢٠٢٠</span><em>The Safety Data Sheet Awareness Certification</em></li>
-      <li><b>شهادة برنامج تقييم المهام</b><span>Knights of Safety · ٢٨ أبريل ٢٠٢٠</span><em>Task Assessment Software Certification</em></li>
-      <li><b>نظام إدارة الحوادث — المستوى الأول</b><span>World Health Organization · ٦ أبريل ٢٠٢٠</span><em>Incident Management System — Tier 1</em></li>
-      <li><b>العمل في نظام إدارة الحوادث — المستوى الثاني</b><span>World Health Organization · أبريل ٢٠٢٠</span><em>Working in WHO’s Incident Management System — Tier 2</em></li>
-      <li><b>تعجيل التقدم نحو أهداف التنمية المستدامة المرتبطة بالصحة</b><span>منظمة الصحة العالمية · ٦ أبريل ٢٠٢٠</span><em>Accelerating Progress towards Health-Related SDGs</em></li>
+      <li class="cert"><a class="shot" href="certs/f-f10bf3b9.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — الوعي بالسلامة الكهربائية"><img src="certs/t-f10bf3b9.jpg" alt="الوعي بالسلامة الكهربائية" loading="lazy" decoding="async" width="200" height="127"></a><div class="ctxt"><b>الوعي بالسلامة الكهربائية</b><span>Knights of Safety / International Association for Chemical Safety · ١٥ أبريل ٢٠٢٠</span><em>Electrical Safety Awareness</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-395ad5c7.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — السلامة من الحرائق في مكان العمل"><img src="certs/t-395ad5c7.jpg" alt="السلامة من الحرائق في مكان العمل" loading="lazy" decoding="async" width="200" height="160"></a><div class="ctxt"><b>السلامة من الحرائق في مكان العمل</b><span>Knights of Safety · ٣٠ أبريل ٢٠٢٠</span><em>Workplace Fire Safety Induction</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-ec823d7e.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — الوعي بصحائف بيانات السلامة"><img src="certs/t-ec823d7e.jpg" alt="الوعي بصحائف بيانات السلامة" loading="lazy" decoding="async" width="200" height="164"></a><div class="ctxt"><b>الوعي بصحائف بيانات السلامة</b><span>Knights of Safety / Sevron · ٨ سبتمبر ٢٠٢٠</span><em>The Safety Data Sheet Awareness Certification</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-a2237207.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — شهادة برنامج تقييم المهام"><img src="certs/t-a2237207.jpg" alt="شهادة برنامج تقييم المهام" loading="lazy" decoding="async" width="200" height="98"></a><div class="ctxt"><b>شهادة برنامج تقييم المهام</b><span>Knights of Safety · ٢٨ أبريل ٢٠٢٠</span><em>Task Assessment Software Certification</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-6075a4cd.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — نظام إدارة الحوادث — المستوى الأول"><img src="certs/t-6075a4cd.jpg" alt="نظام إدارة الحوادث — المستوى الأول" loading="lazy" decoding="async" width="200" height="147"></a><div class="ctxt"><b>نظام إدارة الحوادث — المستوى الأول</b><span>World Health Organization · ٦ أبريل ٢٠٢٠</span><em>Incident Management System — Tier 1</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-660eb652.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — العمل في نظام إدارة الحوادث — المستوى الثاني"><img src="certs/t-660eb652.jpg" alt="العمل في نظام إدارة الحوادث — المستوى الثاني" loading="lazy" decoding="async" width="200" height="146"></a><div class="ctxt"><b>العمل في نظام إدارة الحوادث — المستوى الثاني</b><span>World Health Organization · أبريل ٢٠٢٠</span><em>Working in WHO’s Incident Management System — Tier 2</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-50f5a5a9.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — تعجيل التقدم نحو أهداف التنمية المستدامة المرتبطة بالصحة"><img src="certs/t-50f5a5a9.jpg" alt="تعجيل التقدم نحو أهداف التنمية المستدامة المرتبطة بالصحة" loading="lazy" decoding="async" width="200" height="154"></a><div class="ctxt"><b>تعجيل التقدم نحو أهداف التنمية المستدامة المرتبطة بالصحة</b><span>منظمة الصحة العالمية · ٦ أبريل ٢٠٢٠</span><em>Accelerating Progress towards Health-Related SDGs</em></div></li>
     </ul>
     <div class="cert-group">الخدمة العسكرية <span class="lat">MILITARY SERVICE</span></div>
     <ul class="cert-list">
-      <li><b>شهادة الخدمة العسكرية</b><span>وزارة الدفاع · ٢٠٢٢</span><em>Certificate of Military Service</em></li>
+      <li class="cert"><a class="shot" href="certs/f-52dc3096.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — شهادة الخدمة العسكرية"><img src="certs/t-52dc3096.jpg" alt="شهادة الخدمة العسكرية" loading="lazy" decoding="async" width="200" height="251"></a><div class="ctxt"><b>شهادة الخدمة العسكرية</b><span>وزارة الدفاع · ٢٠٢٢</span><em>Certificate of Military Service</em></div></li>
     </ul>
     <div class="cert-group">التكريمات <span class="lat">RECOGNITION</span></div>
     <ul class="cert-list">
-      <li><b>Star of the Month — ديسمبر ٢٠٢٢</b><span>EDARA / Eastown Residences — Landscape · ديسمبر ٢٠٢٢</span><em>Star of the Month — December 2022</em></li>
-      <li><b>Star of the Month — يوليو ٢٠٢٣</b><span>EDARA / Eastown Residences — Landscape · يوليو ٢٠٢٣</span><em>Star of the Month — July 2023</em></li>
+      <li class="cert"><a class="shot" href="certs/f-d6b01c22.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — Star of the Month — ديسمبر ٢٠٢٢"><img src="certs/t-d6b01c22.jpg" alt="Star of the Month — ديسمبر ٢٠٢٢" loading="lazy" decoding="async" width="200" height="120"></a><div class="ctxt"><b>Star of the Month — ديسمبر ٢٠٢٢</b><span>EDARA / Eastown Residences — Landscape · ديسمبر ٢٠٢٢</span><em>Star of the Month — December 2022</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-495e659d.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — Star of the Month — يوليو ٢٠٢٣"><img src="certs/t-495e659d.jpg" alt="Star of the Month — يوليو ٢٠٢٣" loading="lazy" decoding="async" width="200" height="143"></a><div class="ctxt"><b>Star of the Month — يوليو ٢٠٢٣</b><span>EDARA / Eastown Residences — Landscape · يوليو ٢٠٢٣</span><em>Star of the Month — July 2023</em></div></li>
     </ul>
     <div class="cert-group">التطوير المهني <span class="lat">PROFESSIONAL DEVELOPMENT</span></div>
     <ul class="cert-list">
-      <li><b>الرخصة الدولية لقيادة الحاسب — ICDL Base</b><span>Edraak / SPECTRO · ٢٠١٩</span><em>ICDL Base</em></li>
-      <li><b>ICDL — Word · PowerPoint · Excel · Access</b><span>Anwar Resala Team · بدون تاريخ مطبوع</span><em>ICDL — Word, PowerPoint, Excel, Access</em></li>
-      <li><b>مهارات الاتصال وإدارة الذات</b><span>WOW Courses Academy · ٢٠١٥</span><em>Communication & Self-Management Skills</em></li>
-      <li><b>التسويق الرقمي</b><span>Anwar Resala Team · بدون تاريخ مطبوع</span><em>Digital Marketing Course</em></li>
-      <li><b>مسار مهارات التوظيف</b><span>Aspire / USAID / الجامعة الأمريكية بالقاهرة · أبريل ٢٠١٩</span><em>Employability Skills Track</em></li>
-      <li><b>أساسيات التغذية الرياضية</b><span>SÅST / ICSSPE · ٢٠٢٠</span><em>Basic Sports Nutrition</em></li>
-      <li><b>الغذاء والتغذية</b><span>إدراك · بدون تاريخ مطبوع</span><em>Nutrition — Edraak</em></li>
-      <li><b>من فكرة إلى شركة: مقدمة في ريادة الأعمال</b><span>إدراك / الجامعة الأمريكية بالقاهرة · بدون تاريخ مطبوع</span><em>From Idea to Company</em></li>
-      <li><b>حدد فكرة مشروعك — ٢٠ ساعة</b><span>البنك المركزي المصري / المعهد المصرفي المصري · يوليو ٢٠١٩</span><em>Develop Your Business Idea</em></li>
-      <li><b>دورة التسويق الاحترافي</b><span>AmCham — Career Development Center · مايو ٢٠٢٠</span><em>Marketing Professional Course</em></li>
+      <li class="cert"><a class="shot" href="certs/f-eae71823.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — الرخصة الدولية لقيادة الحاسب — ICDL Base"><img src="certs/t-eae71823.jpg" alt="الرخصة الدولية لقيادة الحاسب — ICDL Base" loading="lazy" decoding="async" width="200" height="114"></a><div class="ctxt"><b>الرخصة الدولية لقيادة الحاسب — ICDL Base</b><span>Edraak / SPECTRO · ٢٠١٩</span><em>ICDL Base</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-30077547.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — ICDL — Word · PowerPoint · Excel · Access"><img src="certs/t-30077547.jpg" alt="ICDL — Word · PowerPoint · Excel · Access" loading="lazy" decoding="async" width="200" height="118"></a><div class="ctxt"><b>ICDL — Word · PowerPoint · Excel · Access</b><span>Anwar Resala Team · بدون تاريخ مطبوع</span><em>ICDL — Word, PowerPoint, Excel, Access</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-1cdffb7c.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — مهارات الاتصال وإدارة الذات"><img src="certs/t-1cdffb7c.jpg" alt="مهارات الاتصال وإدارة الذات" loading="lazy" decoding="async" width="200" height="164"></a><div class="ctxt"><b>مهارات الاتصال وإدارة الذات</b><span>WOW Courses Academy · ٢٠١٥</span><em>Communication & Self-Management Skills</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-db193135.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — التسويق الرقمي"><img src="certs/t-db193135.jpg" alt="التسويق الرقمي" loading="lazy" decoding="async" width="200" height="120"></a><div class="ctxt"><b>التسويق الرقمي</b><span>Anwar Resala Team · بدون تاريخ مطبوع</span><em>Digital Marketing Course</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-d1bf0505.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — مسار مهارات التوظيف"><img src="certs/t-d1bf0505.jpg" alt="مسار مهارات التوظيف" loading="lazy" decoding="async" width="200" height="109"></a><div class="ctxt"><b>مسار مهارات التوظيف</b><span>Aspire / USAID / الجامعة الأمريكية بالقاهرة · أبريل ٢٠١٩</span><em>Employability Skills Track</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-00eaedeb.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — أساسيات التغذية الرياضية"><img src="certs/t-00eaedeb.jpg" alt="أساسيات التغذية الرياضية" loading="lazy" decoding="async" width="200" height="181"></a><div class="ctxt"><b>أساسيات التغذية الرياضية</b><span>SÅST / ICSSPE · ٢٠٢٠</span><em>Basic Sports Nutrition</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-fb7f04d1.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — الغذاء والتغذية"><img src="certs/t-fb7f04d1.jpg" alt="الغذاء والتغذية" loading="lazy" decoding="async" width="200" height="114"></a><div class="ctxt"><b>الغذاء والتغذية</b><span>إدراك · بدون تاريخ مطبوع</span><em>Nutrition — Edraak</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-22161602.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — من فكرة إلى شركة: مقدمة في ريادة الأعمال"><img src="certs/t-22161602.jpg" alt="من فكرة إلى شركة: مقدمة في ريادة الأعمال" loading="lazy" decoding="async" width="200" height="116"></a><div class="ctxt"><b>من فكرة إلى شركة: مقدمة في ريادة الأعمال</b><span>إدراك / الجامعة الأمريكية بالقاهرة · بدون تاريخ مطبوع</span><em>From Idea to Company</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-c9c61c6b.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — حدد فكرة مشروعك — ٢٠ ساعة"><img src="certs/t-c9c61c6b.jpg" alt="حدد فكرة مشروعك — ٢٠ ساعة" loading="lazy" decoding="async" width="200" height="97"></a><div class="ctxt"><b>حدد فكرة مشروعك — ٢٠ ساعة</b><span>البنك المركزي المصري / المعهد المصرفي المصري · يوليو ٢٠١٩</span><em>Develop Your Business Idea</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-f95cf14f.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — دورة التسويق الاحترافي"><img src="certs/t-f95cf14f.jpg" alt="دورة التسويق الاحترافي" loading="lazy" decoding="async" width="200" height="123"></a><div class="ctxt"><b>دورة التسويق الاحترافي</b><span>AmCham — Career Development Center · مايو ٢٠٢٠</span><em>Marketing Professional Course</em></div></li>
     </ul>
     <div class="cert-group">تقديرات الجامعة <span class="lat">UNIVERSITY RECOGNITION</span></div>
     <ul class="cert-list">
-      <li><b>تقدير — يوم الغذاء العالمي</b><span>كلية الزراعة، جامعة الزقازيق · ٢٠١٧ / ٢٠١٨</span><em>Appreciation — World Food Day</em></li>
-      <li><b>شهادة تقدير — تنظيم يوم الخريجين السادس</b><span>كلية الزراعة، جامعة الزقازيق · ٢٠١٧ / ٢٠١٨</span><em>Certificate of Appreciation — Graduates Day</em></li>
+      <li class="cert"><a class="shot" href="certs/f-b97ee60e.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — تقدير — يوم الغذاء العالمي"><img src="certs/t-b97ee60e.jpg" alt="تقدير — يوم الغذاء العالمي" loading="lazy" decoding="async" width="200" height="249"></a><div class="ctxt"><b>تقدير — يوم الغذاء العالمي</b><span>كلية الزراعة، جامعة الزقازيق · ٢٠١٧ / ٢٠١٨</span><em>Appreciation — World Food Day</em></div></li>
+      <li class="cert"><a class="shot" href="certs/f-16254eda.jpg" target="_blank" rel="noopener" aria-label="صورة الشهادة — شهادة تقدير — تنظيم يوم الخريجين السادس"><img src="certs/t-16254eda.jpg" alt="شهادة تقدير — تنظيم يوم الخريجين السادس" loading="lazy" decoding="async" width="200" height="164"></a><div class="ctxt"><b>شهادة تقدير — تنظيم يوم الخريجين السادس</b><span>كلية الزراعة، جامعة الزقازيق · ٢٠١٧ / ٢٠١٨</span><em>Certificate of Appreciation — Graduates Day</em></div></li>
     </ul>
   </div>
 </section>
